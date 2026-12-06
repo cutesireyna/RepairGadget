@@ -1,184 +1,43 @@
-
 // ==========================================
-// SIDEBAR NAVIGATION
-// ==========================================
-
-const navLinks = document.querySelectorAll(".nav-link");
-
-navLinks.forEach(link => {
-
-    link.addEventListener("click", function() {
-
-        navLinks.forEach(item => {
-            item.classList.remove("active");
-        });
-
-        this.classList.add("active");
-
-        // Allow normal HTML navigation
-        // Do not use event.preventDefault()
-
-    });
-
-});
-
-
-// ==========================================
-// REPAIR SEARCH
+// DISPLAY RECENT REPAIRS
 // ==========================================
 
-const searchInput = document.getElementById("searchInput");
-const searchButton = document.getElementById("searchButton");
-const repairCards = document.querySelectorAll(".repair-card");
-const noResults = document.getElementById("noResults");
+const recentRepairs = document.getElementById("recentRepairs");
 
-function searchRepairs() {
+function displayRecentRepairs() {
 
-    const searchValue = searchInput.value.toLowerCase().trim();
+    const repairs =
+        JSON.parse(localStorage.getItem("repairBookings")) || [];
 
-    let found = 0;
+    if (repairs.length === 0) {
 
-    repairCards.forEach(card => {
+        recentRepairs.innerHTML = `
+            <div class="empty-icon">▤</div>
+            <h3>No repairs yet</h3>
+            <p>Book your first repair and track it here.</p>
+            <button class="blue-button book-button">
+                Book a repair
+            </button>
+        `;
 
-        const repairName = card.dataset.search.toLowerCase();
+        recentRepairs.querySelector(".book-button")
+            .addEventListener("click", function() {
+                window.location.href = "services.html";
+            });
 
-        if (repairName.includes(searchValue)) {
-
-            card.style.display = "flex";
-            found++;
-
-        } else {
-
-            card.style.display = "none";
-
-        }
-
-    });
-
-    noResults.style.display = found === 0 ? "block" : "none";
-
-}
-
-if (searchButton && searchInput) {
-
-    searchButton.addEventListener("click", searchRepairs);
-
-    searchInput.addEventListener("input", searchRepairs);
-
-    searchInput.addEventListener("keypress", function(event) {
-
-        if (event.key === "Enter") {
-            searchRepairs();
-        }
-
-    });
-
-}
-
-
-// ==========================================
-// SERVICE CATEGORY
-// ==========================================
-
-const serviceCards = document.querySelectorAll(".service-card");
-
-serviceCards.forEach(card => {
-
-    card.addEventListener("click", function() {
-
-        const category = this.dataset.category;
-
-        window.location.href =
-            "services.html?category=" + encodeURIComponent(category);
-
-    });
-
-});
-
-
-// ==========================================
-// BOOK A REPAIR BUTTON
-// ==========================================
-
-const bookButtons = document.querySelectorAll(".book-button");
-
-bookButtons.forEach(button => {
-
-    button.addEventListener("click", function() {
-
-        window.location.href = "services.html";
-
-    });
-
-});
-
-
-// ==========================================
-// NOTIFICATIONS
-// ==========================================
-
-const notificationButton = document.getElementById("notificationButton");
-
-if (notificationButton) {
-
-    notificationButton.addEventListener("click", function() {
-
-        window.location.href = "notifications.html";
-
-    });
-
-}
-
-// MOBILE HAMBURGER MENU
-
-const hamburger = document.getElementById("hamburger");
-const sidebar = document.querySelector(".sidebar");
-const sidebarOverlay = document.getElementById("sidebarOverlay");
-
-function openSidebar() {
-    sidebar.classList.add("active");
-    sidebarOverlay.classList.add("active");
-
-    hamburger.setAttribute("aria-expanded", "true");
-    hamburger.innerHTML = "✕";
-}
-
-function closeSidebar() {
-    sidebar.classList.remove("active");
-    sidebarOverlay.classList.remove("active");
-
-    hamburger.setAttribute("aria-expanded", "false");
-    hamburger.innerHTML = "☰";
-}
-
-// Toggle menu
-hamburger.addEventListener("click", function() {
-
-    if (sidebar.classList.contains("active")) {
-        closeSidebar();
-    } else {
-        openSidebar();
+        return;
     }
 
-});
+    // Show the latest 3 bookings
+    const latestRepairs = repairs.slice(-3).reverse();
 
-// Close when clicking outside
-sidebarOverlay.addEventListener("click", closeSidebar);
+    recentRepairs.innerHTML = latestRepairs.map(repair => `
+        <div class="recent-repair-item">
+            <h4>${repair.device || "Gadget"}</h4>
+            <p>${repair.service || "Repair service"}</p>
+            <span>${repair.status || "Pending"}</span>
+        </div>
+    `).join("");
+}
 
-// Close after selecting a navigation link
-document.querySelectorAll(".nav-link").forEach(link => {
-
-    link.addEventListener("click", function() {
-        closeSidebar();
-    });
-
-});
-
-// Close using Escape key
-document.addEventListener("keydown", function(event) {
-
-    if (event.key === "Escape") {
-        closeSidebar();
-    }
-
-});
+displayRecentRepairs();
