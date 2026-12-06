@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,21 +13,22 @@
 <body>
 
 <div class="dashboard">
+
     <!-- MOBILE HEADER -->
-<header class="mobile-header">
-    <button class="hamburger" id="hamburger"
-            aria-label="Open navigation"
-            aria-expanded="false">
-        ☰
-    </button>
+    <header class="mobile-header">
+        <button class="hamburger" id="hamburger"
+                aria-label="Open navigation"
+                aria-expanded="false">
+            ☰
+        </button>
 
-    <strong>REPAIR GADGET SYSTEM</strong>
-</header>
+        <strong>REPAIR GADGET SYSTEM</strong>
+    </header>
 
-<!-- SIDEBAR OVERLAY -->
-<div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <!-- SIDEBAR OVERLAY -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
 
-
+    <!-- SIDEBAR -->
     <aside class="sidebar">
 
         <div class="logo">
@@ -62,7 +63,6 @@
 
         </nav>
 
-
         <!-- SIDEBAR BOTTOM -->
         <div class="sidebar-bottom">
 
@@ -84,7 +84,6 @@
         </div>
 
     </aside>
-
 
     <!-- MAIN CONTENT -->
     <main class="main-content">
@@ -110,7 +109,6 @@
             </div>
 
         </header>
-
 
         <!-- DASHBOARD CONTENT -->
         <div class="dashboard-content">
@@ -147,7 +145,6 @@
 
                 </section>
 
-
                 <!-- RECENT REPAIRS -->
                 <section class="recent-section">
 
@@ -161,26 +158,14 @@
 
                     </div>
 
-                    <div class="empty-repairs">
-
-                        <div class="empty-icon">▤</div>
-
-                        <h3>No repairs yet</h3>
-
-                        <p>
-                            Book your first repair and track it here.
-                        </p>
-
-                        <button class="blue-button book-button">
-                            Book a repair
-                        </button>
+                    <!-- JavaScript will display recent bookings here -->
+                    <div class="empty-repairs" id="recentRepairs">
 
                     </div>
 
                 </section>
 
             </div>
-
 
             <!-- SEARCH BAR -->
             <div class="search-container">
@@ -206,7 +191,6 @@
 
             </div>
 
-
             <!-- OTHER SERVICES -->
             <section class="services-section">
 
@@ -220,67 +204,36 @@
 
                 </div>
 
-
                 <div class="service-list">
 
-                    <button
-                        class="service-card"
-                        data-category="Phone">
-
+                    <button class="service-card" data-category="Phone">
                         <span class="service-icon">▯</span>
-
                         <strong>Phone repair</strong>
-
                     </button>
 
-
-                    <button
-                        class="service-card"
-                        data-category="Tablet">
-
+                    <button class="service-card" data-category="Tablet">
                         <span class="service-icon">▣</span>
-
                         <strong>Tablet repair</strong>
-
                     </button>
 
-
-                    <button
-                        class="service-card"
-                        data-category="Laptop">
-
+                    <button class="service-card" data-category="Laptop">
                         <span class="service-icon">▱</span>
-
                         <strong>Laptop repair</strong>
-
                     </button>
 
-
-                    <button
-                        class="service-card"
-                        data-category="Watch">
-
+                    <button class="service-card" data-category="Watch">
                         <span class="service-icon">◴</span>
-
                         <strong>Watch repair</strong>
-
                     </button>
 
-
-                    <button
-                        class="service-card"
-                        data-category="Others">
-
+                    <button class="service-card" data-category="Others">
                         <span class="service-icon">•••</span>
-
                         <strong>Others</strong>
-
                     </button>
 
                 </div>
 
             </section>
-
 
             <!-- POPULAR REPAIRS -->
             <section class="popular-section">
@@ -295,90 +248,66 @@
 
                 </div>
 
-
                 <div class="repair-grid" id="repairGrid">
 
                     <!-- REPAIR 1 -->
-                    <div
-                        class="repair-card"
-                        data-search="iphone battery replacement phone">
+                    <div class="repair-card"
+                         data-search="iphone battery replacement phone">
 
                         <div class="repair-icon">▣</div>
 
                         <div class="repair-details">
-
                             <h4>iPhone battery replacement</h4>
-
                             <div class="rating">★★★★★</div>
-
                             <small>4.9 · 45–60 min</small>
-
                         </div>
 
                         <strong class="price">₱1,800</strong>
 
                     </div>
 
-
                     <!-- REPAIR 2 -->
-                    <div
-                        class="repair-card"
-                        data-search="charging port repair phone">
+                    <div class="repair-card"
+                         data-search="charging port repair phone">
 
                         <div class="repair-icon">ϟ</div>
 
                         <div class="repair-details">
-
                             <h4>Charging port repair</h4>
-
                             <div class="rating">★★★★★</div>
-
                             <small>4.7 · 1 hour</small>
-
                         </div>
 
                         <strong class="price">₱900</strong>
 
                     </div>
 
-
                     <!-- REPAIR 3 -->
-                    <div
-                        class="repair-card"
-                        data-search="iphone 11 screen replacement phone">
+                    <div class="repair-card"
+                         data-search="iphone 11 screen replacement phone">
 
                         <div class="repair-icon">▯</div>
 
                         <div class="repair-details">
-
                             <h4>iPhone 11 screen replacement</h4>
-
                             <div class="rating">★★★★★</div>
-
                             <small>4.8 · 1–2 hours</small>
-
                         </div>
 
                         <strong class="price">₱2,500</strong>
 
                     </div>
 
-
                     <!-- REPAIR 4 -->
-                    <div
-                        class="repair-card"
-                        data-search="hardware diagnostics laptop tablet">
+                    <div class="repair-card"
+                         data-search="hardware diagnostics laptop tablet">
 
                         <div class="repair-icon search-repair">⌕</div>
 
                         <div class="repair-details">
-
                             <h4>Hardware diagnostics</h4>
-
                             <div class="rating">★★★★★</div>
-
                             <small>4.8 · 1 hour</small>
-
                         </div>
 
                         <strong class="price">₱500</strong>
@@ -386,7 +315,6 @@
                     </div>
 
                 </div>
-
 
                 <p id="noResults" style="display:none;">
                     No matching repairs found.
@@ -400,9 +328,9 @@
 
 </div>
 
-
 <!-- JAVASCRIPT -->
 <script src="home.js"></script>
 
 </body>
 </html>
+```
