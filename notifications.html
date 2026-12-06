@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Repair Gadget System | Notifications</title>
+
+    <link rel="stylesheet" href="notification.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <!-- LOGO -->
+        <div class="logo">
+            <div class="logo-icon">⚙️🔧</div>
+            <h2>REPAIR GADGET</h2>
+            <span>SYSTEM</span>
+        </div>
+
+        <!-- NAVIGATION -->
+        <nav class="navigation">
+
+            <a href="home.html" class="nav-link">
+                <span>⌂</span> Home
+            </a>
+
+            <a href="services.html" class="nav-link">
+                <span>⚒</span> Services
+            </a>
+
+            <a href="my-repair.html" class="nav-link">
+                <span>▤</span> My repairs
+            </a>
+
+            <a href="notifications.html" class="nav-link active">
+                <span>♧</span> Notifications
+                <small class="notification-count" id="sidebarCount">1</small>
+            </a>
+
+            <a href="profile.html" class="nav-link">
+                <span>♙</span> Profile
+            </a>
+
+        </nav>
+
+        <!-- USER PROFILE -->
+        <div class="sidebar-bottom">
+
+            <div class="user-profile">
+
+                <div class="avatar">J</div>
+
+                <div class="user-info">
+                    <strong>Jhanna</strong>
+                    <small>juan@gmail.com</small>
+                </div>
+
+            </div>
+
+            <a href="index.html" class="logout">
+                <span>⇥</span> Log out
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- SIDEBAR OVERLAY FOR MOBILE -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+
+            <div class="topbar-left">
+
+                <!-- HAMBURGER BUTTON -->
+                <button
+                    class="menu-toggle"
+                    id="menuToggle"
+                    aria-label="Open navigation menu"
+                    aria-expanded="false">
+                    ☰
+                </button>
+
+                <div class="page-heading">
+
+                    <button class="back-button" onclick="goBack()">
+                        ←
+                    </button>
+
+                    <h1>Notifications</h1>
+
+                </div>
+
+            </div>
+
+
+            <!-- TOP ACTIONS -->
+            <div class="top-actions">
+
+                <button class="notification-button">
+                    ♧
+                    <span class="notification-dot" id="topDot">1</span>
+                </button>
+
+                <button class="top-avatar">J</button>
+
+            </div>
+
+        </header>
+
+
+        <!-- NOTIFICATIONS CONTENT -->
+        <section class="content">
+
+            <!-- NOTIFICATION HEADER -->
+            <div class="notification-header">
+
+                <p id="unreadText">1 unread</p>
+
+                <button id="markAllRead">
+                    Mark all as read
+                </button>
+
+            </div>
+
+
+            <!-- NOTIFICATION LIST -->
+            <div class="notification-list" id="notificationList">
+
+                <!-- WELCOME NOTIFICATION -->
+                <div class="notification-card unread"
+                     data-id="welcome">
+
+                    <div class="notification-icon">
+                        ♧
+                    </div>
+
+                    <div class="notification-details">
+
+                        <h3>Welcome to Repair Gadget</h3>
+
+                        <p>
+                            Book your first repair in about a minute.
+                        </p>
+
+                        <span class="notification-date">
+                            Dec 6, 2026 · 3:36 PM
+                        </span>
+
+                    </div>
+
+                    <span class="unread-indicator"></span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+<script src="notification.js"></script>
+
+</body>
+</html>

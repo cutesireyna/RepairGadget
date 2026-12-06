@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repair Gadget System | Services</title>
+    <link rel="stylesheet" href="service.css">
+</head>
+<body>
+
+<div class="dashboard">
+</button>
+    
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">⚙️🔧</div>
+            <h2>REPAIR GADGET</h2>
+            <span>SYSTEM</span>
+        </div>
+
+        <nav class="navigation">
+
+            <a href="home.html" class="nav-link">
+                <span>⌂</span> Home
+            </a>
+
+            <a href="services.html" class="nav-link active">
+                <span>⚒</span> Services
+            </a>
+
+            <a href="my-repair.html" class="nav-link">
+                <span>▤</span> My repairs
+            </a>
+
+            <a href="notifications.html" class="nav-link">
+                <span>♧</span> Notifications
+                <small class="notification-count">1</small>
+            </a>
+
+            <a href="profile.html" class="nav-link">
+                <span>♙</span> Profile
+            </a>
+
+        </nav>
+
+        <!-- USER PROFILE -->
+        <div class="sidebar-bottom">
+
+            <div class="user-profile">
+                <div class="avatar">J</div>
+
+                <div class="user-info">
+                    <strong>Jhanna</strong>
+                    <small>juan@gmail.com</small>
+                </div>
+            </div>
+
+            <a href="index.html" class="logout">
+                <span>⇥</span> Log out
+            </a>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOP BAR -->
+        <header class="topbar">
+            <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+    ☰
+</button>
+
+            <h1>All services</h1>
+
+            <div class="top-actions">
+
+                <button class="notification-button" id="notificationButton">
+                    ♧
+                    <span class="notification-dot">1</span>
+                </button>
+
+                <button class="top-avatar">J</button>
+
+            </div>
+
+        </header>
+
+
+        <!-- SERVICES CONTENT -->
+        <section class="content">
+
+            <!-- SEARCH BAR -->
+            <div class="search-box">
+
+                <span class="search-icon">⌕</span>
+
+                <input
+                    type="text"
+                    id="serviceSearch"
+                    placeholder="Search repairs, e.g. iPhone screen">
+
+            </div>
+
+
+            <!-- SERVICE CARDS -->
+            <div class="service-grid" id="serviceGrid">
+
+                <!-- PHONE -->
+                <button class="service-card"
+                    data-name="Phone repair"
+                    data-keywords="phone mobile screen battery camera">
+
+                    <div class="service-icon blue">
+                        ▯
+                    </div>
+
+                    <div class="service-info">
+                        <h3>Phone repair</h3>
+                        <p>Screens, batteries, cameras</p>
+                    </div>
+
+                    <span class="arrow">›</span>
+
+                </button>
+
+
+                <!-- TABLET -->
+                <button class="service-card"
+                    data-name="Tablet repair"
+                    data-keywords="tablet ipad screen charging ports">
+
+                    <div class="service-icon cyan">
+                        ▣
+                    </div>
+
+                    <div class="service-info">
+                        <h3>Tablet repair</h3>
+                        <p>Screens, charging ports</p>
+                    </div>
+
+                    <span class="arrow">›</span>
+
+                </button>
+
+
+                <!-- LAPTOP -->
+                <button class="service-card"
+                    data-name="Laptop repair"
+                    data-keywords="laptop keyboard battery screen">
+
+                    <div class="service-icon orange">
+                        ▱
+                    </div>
+
+                    <div class="service-info">
+                        <h3>Laptop repair</h3>
+                        <p>Keyboards, batteries, screens</p>
+                    </div>
+
+                    <span class="arrow">›</span>
+
+                </button>
+
+
+                <!-- WATCH -->
+                <button class="service-card"
+                    data-name="Watch repair"
+                    data-keywords="watch smartwatch strap glass battery">
+
+                    <div class="service-icon blue">
+                        ◴
+                    </div>
+
+                    <div class="service-info">
+                        <h3>Watch repair</h3>
+                        <p>Straps, glass, batteries</p>
+                    </div>
+
+                    <span class="arrow">›</span>
+
+                </button>
+
+
+                <!-- AUDIO -->
+                <button class="service-card"
+                    data-name="Audio device repair"
+                    data-keywords="audio earbuds speakers headphones">
+
+                    <div class="service-icon orange">
+                        ♫
+                    </div>
+
+                    <div class="service-info">
+                        <h3>Audio device repair</h3>
+                        <p>Earbuds, speakers, headphones</p>
+                    </div>
+
+                    <span class="arrow">›</span>
+
+                </button>
+
+
+                <!-- DESKTOP -->
+                <button class="service-card"
+                    data-name="Desktop & PC repair"
+                    data-keywords="desktop computer pc hardware diagnostics cleaning">
+
+                    <div class="service-icon cyan">
+                        ▣
+                    </div>
+
+                    <div class="service-info">
+                        <h3>Desktop & PC repair</h3>
+                        <p>Hardware diagnostics, cleaning</p>
+                    </div>
+
+                    <span class="arrow">›</span>
+
+                </button>
+
+            </div>
+
+            <p id="noResults">
+                No services found. Try another keyword.
+            </p>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="service.js"></script>
+
+</body>
+</html>

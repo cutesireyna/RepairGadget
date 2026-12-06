@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repair Gadget System | Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="gear gear-top">⚙</div>
+    <div class="gear gear-bottom">⚙</div>
+
+    <main class="container">
+
+        <!-- LEFT PANEL -->
+        <section class="left-panel">
+
+            <div class="logo">
+                <div class="logo-icon">⚙️🔧</div>
+                <h2>REPAIR GADGET</h2>
+                <span>— SYSTEM —</span>
+            </div>
+
+            <div class="left-content">
+                <h1>We repair,<br>you relax.</h1>
+
+                <p>
+                    Book a repair in a minute, follow it from
+                    drop-off to pickup, and get your gadget
+                    back working.
+                </p>
+
+                <div class="features">
+                    <div class="feature">
+                        <span>◷</span>
+                        Most repairs done in 1–2 hours
+                    </div>
+
+                    <div class="feature">
+                        <span>♢</span>
+                        Original parts, up to 3 months warranty
+                    </div>
+
+                    <div class="feature">
+                        <span>▣</span>
+                        Drop it in-store or we pick it up
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- RIGHT PANEL -->
+        <section class="right-panel">
+
+            <div class="form-wrapper">
+
+                <p class="eyebrow">We fix, you enjoy</p>
+
+                <h2>Welcome back!</h2>
+
+                <p class="subtitle">
+                    Please log in to your account
+                </p>
+
+                <form id="loginForm">
+
+                    <div class="form-group">
+                        <label for="email">Username or email</label>
+
+                        <div class="input-box">
+                            <span>✉</span>
+                            <input
+                                type="text"
+                                id="email"
+                                placeholder="you@example.com"
+                                required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+
+                        <div class="input-box">
+                            <span>♙</span>
+
+                            <input
+                                type="password"
+                                id="password"
+                                placeholder="••••••••"
+                                required>
+
+                            <button
+                                type="button"
+                                id="togglePassword">
+                                ◉
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="login-options">
+                        <label class="remember">
+                            <input type="checkbox" id="remember">
+                            Remember me
+                        </label>
+
+                        <a href="forgot-password.html">
+                            Forgot password?
+                        </a>
+                    </div>
+
+                    <button type="submit" class="login-btn">
+                        Log in
+                    </button>
+
+                    <p id="message"></p>
+
+                </form>
+
+                <p class="signup-text">
+                    Don't have an account?
+                    <a href="signup.html">Sign up</a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
